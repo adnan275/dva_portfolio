@@ -6,7 +6,7 @@ const projectsData = [
   {
     id: "loan-risk",
     title: "Loan Default Risk Analytics Dashboard",
-    theme: "red", // Conceptual theme, mapped to neutral UI with red accents
+    theme: "red",
     repo: "https://github.com/adnan275/SectionE_Group15",
     problem: "Financial institutions need to accurately identify which borrowers are most likely to default based on financial and demographic data, but raw data alone is difficult to interpret at scale.",
     approach: [
@@ -69,7 +69,6 @@ const Projects = () => {
           {projectsData.map((project, idx) => (
             <div key={project.id} className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
               
-              {/* Project Details */}
               <div className={`lg:col-span-7 ${idx % 2 === 1 ? 'lg:order-2' : ''}`}>
                 <motion.div
                   initial={{ opacity: 0, y: 20 }}
@@ -137,7 +136,6 @@ const Projects = () => {
                 </motion.div>
               </div>
 
-              {/* Conceptual Image / Visual Representation */}
               <div className={`lg:col-span-5 ${idx % 2 === 1 ? 'lg:order-1' : ''}`}>
                 <motion.div
                   initial={{ opacity: 0, scale: 0.95 }}

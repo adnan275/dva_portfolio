@@ -15,7 +15,7 @@ const Navbar = () => {
   }, []);
 
   const navLinks = [
-    { name: 'About', href: '#about' },
+    { name: 'About Me', href: '#about' },
     { name: 'Skills', href: '#skills' },
     { name: 'Projects', href: '#projects' },
     { name: 'Process', href: '#process' },
@@ -33,7 +33,6 @@ const Navbar = () => {
           Adnan Rizvi
         </a>
 
-        {/* Desktop Nav */}
         <nav className="hidden md:flex gap-8">
           {navLinks.map((link) => (
             <a 
@@ -46,7 +45,6 @@ const Navbar = () => {
           ))}
         </nav>
 
-        {/* Mobile Menu Toggle */}
         <button 
           className="md:hidden text-ink"
           onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
@@ -55,7 +53,6 @@ const Navbar = () => {
         </button>
       </div>
 
-      {/* Mobile Nav */}
       {isMobileMenuOpen && (
         <motion.div 
           initial={{ opacity: 0, y: -10 }}

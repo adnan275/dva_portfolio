@@ -4,7 +4,6 @@ import { ArrowRight, Database, BarChart3 } from 'lucide-react';
 const Hero = () => {
   return (
     <section className="relative min-h-[90vh] flex items-center pt-20 overflow-hidden bg-black">
-      {/* Background decoration */}
       <div className="absolute top-1/4 -right-64 w-[500px] h-[500px] bg-accent-600/10 rounded-full filter blur-[100px] opacity-70 z-0 pointer-events-none"></div>
       <div className="absolute bottom-1/4 -left-64 w-[500px] h-[500px] bg-blue-600/10 rounded-full filter blur-[100px] opacity-70 z-0 pointer-events-none"></div>
 

@@ -46,7 +46,6 @@ const Process = () => {
         </motion.div>
 
         <div className="relative">
-          {/* Vertical line connecting steps */}
           <div className="hidden md:block absolute left-8 top-8 bottom-8 w-px bg-white/10"></div>
 
           <div className="space-y-12">
